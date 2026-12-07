@@ -29,12 +29,14 @@ Python's basic server does not automatically use the custom `404.html` for missi
 | `project2-details.html` | Power Optimizers renewable-energy concept |
 | `contact.html` | Email, copy-email control, and external profile links |
 | `404.html` | Custom missing-page response for GitHub Pages |
-| `styles.css` | Shared responsive layout, light/dark colours, and print styles |
-| `theme.js` | Theme preference applied before the stylesheet renders |
-| `script.js` | Theme control, mobile menu, current year, and copy-email behaviour |
+| `assets/v1/styles.css` | Shared responsive layout, light/dark colours, and print styles |
+| `assets/v1/theme.js` | Theme preference applied before the stylesheet renders |
+| `assets/v1/script.js` | Theme control, mobile menu, current year, and copy-email behaviour |
 | `sitemap.xml`, `robots.txt` | Public-page discovery metadata |
 | `CNAME`, `.nojekyll` | Custom-domain and static GitHub Pages configuration |
 | `scripts/verify_site.py` | Local consistency checks using Python's standard library |
+
+Shared CSS and JavaScript use the versioned `assets/v1/` directory so browsers do not reuse files cached from the previous design. Identical root-level copies are retained for compatibility with previously cached HTML; new pages use the versioned paths. For a future coordinated asset release, use a new version directory and update the references in every HTML page, including `404.html`.
 
 Edit the HTML files directly. Keep the shared header/footer consistent across pages, and update page titles, descriptions, canonical URLs, and `sitemap.xml` when adding or renaming pages. Use local images with accurate alternative text and dimensions.
 
@@ -57,7 +59,7 @@ These removals do not erase old files from Git history. After publishing, old No
 
 The light/dark control appears in the shared header. On first visit, the theme follows the operating system preference. An explicit selection is stored locally under `rj-theme` and reused across pages and visits. Storage changes synchronize between tabs. If storage is unavailable, switching still works for the current page.
 
-`theme.js` must remain before `styles.css` in each page's head to apply the theme before paint. `script.js` is deferred. Keep the controls' IDs, accessible labels, and state attributes intact when editing the header.
+`assets/v1/theme.js` must remain before `assets/v1/styles.css` in each page's head to apply the theme before paint. `assets/v1/script.js` is deferred. Keep the controls' IDs, accessible labels, and state attributes intact when editing the header.
 
 On small screens, the menu button opens the navigation. Escape closes it and returns focus to the button; selecting a link, clicking outside, or moving back to a desktop layout also closes it. Navigation remains available when JavaScript is disabled.
 
@@ -76,8 +78,8 @@ The check verifies local links and assets, anchor targets, removal of Notes mate
 If Node.js is available, syntax-check the shared scripts:
 
 ```bash
-node --check theme.js
-node --check script.js
+node --check assets/v1/theme.js
+node --check assets/v1/script.js
 ```
 
 Before publishing, also inspect the pages in a browser at desktop and mobile sizes. Exercise both themes, navigation, keyboard focus, theme persistence, clipboard fallback, and missing-page behaviour. A static check does not establish visual accessibility, browser compatibility, external-link availability, or successful deployment.
