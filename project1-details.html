@@ -2,59 +2,61 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Smart Home Automation System - Rabi Jayswal</title>
-  <link rel="icon" type="image/png" href="icon.png">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>U-Turn Accident Prevention System — Rabi Jayswal</title>
+  <meta name="description" content="An academic warning-system project using Arduino, ultrasonic sensors, LCD displays, RGB indicators, and a buzzer to explore awareness around blind turns.">
+  <meta name="theme-color" content="#f6f5ef">
+  <meta name="color-scheme" content="light dark">
+
+  <link rel="canonical" href="https://www.rabijayswal.com.np/project1-details.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Rabi Jayswal">
+  <meta property="og:title" content="U-Turn Accident Prevention System — Rabi Jayswal">
+  <meta property="og:description" content="An academic warning-system project using Arduino, ultrasonic sensors, LCD displays, RGB indicators, and a buzzer to explore awareness around blind turns.">
+  <meta property="og:url" content="https://www.rabijayswal.com.np/project1-details.html">
+  <meta property="og:image" content="https://www.rabijayswal.com.np/rabi.jpg">
+  <meta property="og:image:alt" content="Portrait of Rabi Jayswal">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="alternate icon" href="icon.png" type="image/png">
+  <script src="theme.js"></script>
   <link rel="stylesheet" href="styles.css">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
-  <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+  <script src="script.js" defer></script>
 </head>
 <body>
-  <!-- Particles.js Background -->
-  <div id="particles-js"></div>
-
-  <!-- Navigation Bar -->
-  <nav>
-    <div class="nav-container">
-      <a href="index.html" class="logo">RJ</a>
-      <div class="menu-toggle" id="mobile-menu">
-        <span class="bar"></span>
-        <span class="bar"></span>
-        <span class="bar"></span>
-      </div>
-      <ul class="nav-links" id="nav-links">
-        <li><a href="about.html" class="nav-link">About</a></li>
-        <li><a href="notes.html" class="nav-link">Notes</a></li>
-        <li><a href="projects.html" class="nav-link">Projects</a></li>
-        <li><a href="contact.html" class="nav-link">Contact</a></li>
-      </ul>
-    </div>
-  </nav>
-
-  <!-- Project 1 Details Section -->
-  <section class="project-details-section">
-    <h1>U-Turn Accident Prevention System</h1>
-    <div class="project-details-content">
-      <div class="project-details-image">
-        <img src="project1.jpg" alt="Smart Home Automation System">
-      </div>
-      <div class="project-details-text">
-        <h2>Overview</h2>
-        <p>
-          The U-Turn Accident Prevention System utilizes sensors and feedback mechanisms to reduce collisions during U-turns. It enhances driver awareness with real-time alerts and visual indicators.
-        </p>
-        <h2>Features</h2>
-        <ul>
-          <li>Early detection of approaching vehicles using sensors.</li>
-          <li>Visual feedback via RGB LEDs (Green, Blue, Red).</li>
-          <li>Real-time information displayed on LCD screens.</li>
-          <li>Auditory alerts from the buzzer for potential collisions.</li>
-        </ul>
-        <a href="projects.html" class="back-link">Back to Projects</a>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Rabi Jayswal — home"><span class="brand-mark" aria-hidden="true">RJ</span><span class="brand-name">Rabi Jayswal<span>Electrical engineering</span></span></a>
+      <nav class="site-nav" id="site-nav" aria-label="Main navigation"><a class="nav-link" href="index.html">Home</a><a class="nav-link" href="projects.html" aria-current="page">Projects</a><a class="nav-link" href="about.html">About</a><a class="nav-link" href="contact.html">Contact</a></nav>
+      <div class="header-actions">
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to dark mode" aria-pressed="false"><svg class="icon icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg><svg class="icon icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 13.2A9 9 0 0 1 10.8 3.2 9 9 0 1 0 20.8 13.2Z"/></svg><span class="theme-label">Dark</span></button>
+        <button class="menu-toggle" id="menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false"><span class="menu-label">Menu</span><span class="menu-lines" aria-hidden="true"></span></button>
       </div>
     </div>
-  </section>
-  <!-- JavaScript -->
-  <script src="script.js"></script>
+  </header>
+  <main id="main-content" tabindex="-1">
+
+    <header class="container case-header"><a class="breadcrumb" href="projects.html"> All projects</a><p class="eyebrow">Embedded systems</p><h1 class="case-title">U-Turn Accident<br>Prevention System</h1><p class="case-summary">Exploring how local sensing and clear warning signals can help drivers understand what is approaching a blind turn.</p><dl class="case-meta"><div class="case-meta-item"><dt>Status</dt><dd>Academic project</dd></div><div class="case-meta-item"><dt>Focus</dt><dd>Sensing &amp; driver awareness</dd></div><div class="case-meta-item"><dt>Approach</dt><dd>Arduino &amp; feedback</dd></div></dl></header>
+    <figure class="container case-figure"><img src="project1.jpg" alt="Project illustration showing a warning system on either side of a blind mountain-road turn" width="1920" height="1080"><figcaption>Project illustration of the proposed sensing and warning arrangement.</figcaption></figure>
+    <div class="container section case-layout">
+      <aside class="case-aside"><p class="eyebrow">Inside the project</p><nav class="case-nav" aria-label="On this page"><a href="#overview">The problem</a><a href="#approach">System approach</a><a href="#components">Components</a><a href="#scope">Scope &amp; limitations</a></nav></aside>
+      <div class="case-content prose">
+        <section id="overview"><p class="eyebrow">The problem</p><h2>When the road ahead is out of sight.</h2><p>At a blind turn, drivers may have limited visibility of vehicles approaching from the other direction. This project explores how local sensing and understandable alerts could provide additional information before vehicles enter the turn.</p><p>The focus is a sensor-based warning approach: detect an approaching object, interpret the reading, and communicate a warning through visual and audible feedback.</p></section>
+        <section id="approach"><p class="eyebrow">System approach</p><h2>Sense. Interpret. Communicate.</h2><p>Ultrasonic sensors provide distance information to an Arduino-based controller. The controller uses the readings to drive LCD messages, RGB indicators, and a buzzer.</p><div class="flow-grid"><article class="flow-step"><span class="flow-number">01</span><h3>Sense</h3><p>Read distance information from the ultrasonic sensors.</p></article><article class="flow-step"><span class="flow-number">02</span><h3>Interpret</h3><p>Use controller logic to determine the warning condition.</p></article><article class="flow-step"><span class="flow-number">03</span><h3>Communicate</h3><p>Present feedback through displays, indicators, and sound.</p></article></div><p>The design brings sensing and feedback together in an embedded system. Its engineering questions include detection geometry, warning timing, and behaviour when objects are detected on both approaches.</p></section>
+        <section id="components"><p class="eyebrow">Components</p><h2>From readings to feedback.</h2><dl class="component-list"><div><dt>Arduino controller</dt><dd>Processes sensor inputs and coordinates the outputs.</dd></div><div><dt>Ultrasonic sensors</dt><dd>Provide distance information for object detection.</dd></div><div><dt>LCD displays</dt><dd>Present information and warning messages.</dd></div><div><dt>RGB indicators</dt><dd>Provide visible feedback for the current condition.</dd></div><div><dt>Buzzer</dt><dd>Adds an audible warning output.</dd></div></dl></section>
+        <section id="scope"><p class="eyebrow">Scope &amp; limitations</p><h2>A warning-system study.</h2><p>This academic project explores sensing and driver awareness. Real-road use would require further evaluation of detection reliability, installation geometry, environmental conditions, and failure behaviour.</p><div class="callout"><h3>Questions for further evaluation</h3><ul><li>How reliably are objects detected at different positions and speeds?</li><li>How quickly does the system produce a useful warning?</li><li>What happens when both approaches are occupied or a sensor fails?</li><li>How do weather and roadside conditions affect operation?</li></ul></div></section>
+      </div>
+    </div>
+    <section class="container next-project"><div><p class="eyebrow">Next project / Concept</p><h2>Power Optimizers</h2></div><a class="button button-secondary" href="project2-details.html">Explore the concept </a></section>
+
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand"><a href="index.html">Rabi Jayswal<span class="accent">.</span></a><p>Engineering, curiosity, and a creative perspective.</p></div>
+      <nav class="footer-links" aria-label="Footer navigation"><a href="projects.html">Projects</a><a href="https://github.com/RabiJayswal" target="_blank" rel="noopener noreferrer">GitHub <span class="sr-only">(opens in a new tab)</span></a><a href="https://www.linkedin.com/in/rabi-jayswal-1230611ba/" target="_blank" rel="noopener noreferrer">LinkedIn <span class="sr-only">(opens in a new tab)</span></a><a href="mailto:rbjayswal52@gmail.com">Email </a></nav>
+      <p class="footer-note">&copy; <span data-year>2026</span> Rabi Jayswal <span aria-hidden="true">/</span> Nepal</p>
+    </div>
+  </footer>
 </body>
 </html>
