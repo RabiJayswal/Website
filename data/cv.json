@@ -1,0 +1,86 @@
+{
+  "name": "Rabi Jayswal",
+  "role": "Electrical Engineering Student",
+  "location": "Kathmandu, Nepal",
+  "email": "rbjayswal52@gmail.com",
+  "website": "https://www.rabijayswal.com.np/",
+  "github": "https://github.com/RabiJayswal",
+  "linkedin": "https://www.linkedin.com/in/rabi-jayswal-1230611ba/",
+  "updated": "2026-12-07",
+  "updated_label": "7 December 2026",
+  "summary": "Final-year Electrical Engineering student at Pulchowk Campus with project experience in motor diagnostics, PCB fabrication, circuit simulation, and MATLAB analysis. Interested in engineering design, intelligent sensing, and sustainable energy systems, with experience in technical documentation, team coordination, and visual communication.",
+  "education": [
+    {"qualification": "Bachelor of Electrical Engineering", "institution": "Pulchowk Campus", "dates": "2023 - Present"},
+    {"qualification": "+2 Level, NEB", "institution": "Arniko International College", "dates": "2019 - 2021", "result": "CGPA: 3.85"},
+    {"qualification": "Secondary Education Examination (SEE)", "institution": "Golden Future Secondary School", "dates": "2019", "result": "CGPA: 3.90"}
+  ],
+  "experience": [
+    {
+      "role": "Computer Operator - Examination Department",
+      "organization": "Trinity International College",
+      "location": "Dillibazar, Kathmandu",
+      "dates": "December 2021 - December 2023",
+      "highlights": [
+        "Digitized examination records for 2,500+ students by rebuilding Excel workflows, reducing document retrieval and verification time by an estimated 30%.",
+        "Introduced standardized cross-checking for certificates and ID cards, with zero reissue requests reported across two academic years.",
+        "Centralized communication and exam logistics in a shared tracker, achieving 100% on-time scheduling with no reported conflicts."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "Pragatisheel EdgeSense",
+      "status": "Academic project",
+      "description": "Developed a motor fault detection system using sensor-based monitoring and real-time data analysis to identify abnormal operating conditions.",
+      "href": "edgesense.html"
+    },
+    {
+      "name": "U-Turn Accident Prevention System",
+      "status": "Concept",
+      "description": "Designed a conceptual warning system using traffic sensing, alerts, and preventive control logic to explore awareness at U-turn points.",
+      "href": "project1-details.html"
+    },
+    {
+      "name": "Smart Energy Ecosystem for Nepal",
+      "status": "Concept",
+      "description": "Developed a conceptual model connecting renewable energy, smart infrastructure, and data-driven technologies for a sustainable energy ecosystem in Nepal.",
+      "href": "smart-energy.html"
+    }
+  ],
+  "leadership": [
+    {
+      "organization": "Electrical Club, Pulchowk Campus",
+      "role": "Creative Lead & Video Editor",
+      "description": "Contributed visual content and event promotion, and helped organize a technical podcast."
+    },
+    {
+      "organization": "Pulchowkians Fitness Hub (PFH)",
+      "role": "Creative Lead",
+      "description": "Managed creative planning, promotional designs, and digital content for club activities and events."
+    },
+    {
+      "organization": "Nepal Terai Bidhyarthi Navajagaran Sangh (NTBNS)",
+      "role": "Designer",
+      "description": "Created graphics, promotional materials, and visual content for organizational activities."
+    },
+    {
+      "organization": "Saraswati Puja Committee 2082",
+      "role": "Technical Manager",
+      "description": "Coordinated technical requirements and supported the execution of event activities."
+    }
+  ],
+  "skills": [
+    {"category": "Engineering & technical", "items": ["PCB design and fabrication", "Circuit simulation", "MATLAB", "Technical documentation", "Data analysis"]},
+    {"category": "Digital & computer", "items": ["Microsoft Word, Excel, and PowerPoint", "Report preparation", "Database handling"]},
+    {"category": "Design & creative", "items": ["Image and video editing", "3D animation", "Visual communication"]},
+    {"category": "Working with others", "items": ["Communication and teamwork", "Leadership and coordination", "Problem solving and adaptability", "Time management and organization"]}
+  ],
+  "participation": [
+    "Participated in Hult Prize, LOCUS, hackathons, engineering exhibitions, and technical events.",
+    "Attended workshops on IoT, Embedded Systems, and PCB Design & Fabrication.",
+    "Contributed to technical projects, academic exhibitions, and creative initiatives at Pulchowk Campus."
+  ],
+  "interests": ["Artificial intelligence and machine learning", "Smart energy systems", "Digital innovation and transformation", "IoT and intelligent sensing", "Sustainable energy and development", "Data-driven technologies", "Human-centered technology"],
+  "languages": ["English", "Nepali", "Hindi", "Bhojpuri"],
+  "references": "References available upon request."
+}

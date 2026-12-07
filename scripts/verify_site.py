@@ -187,10 +187,11 @@ def verify():
             for attribute in ("aria-labelledby", "aria-describedby", "aria-controls"):
                 for identifier in (node.attrs.get(attribute) or "").split():
                     check(identifier in page.ids, f"{location}: {attribute} refers to missing #{identifier}.")
-            for attribute in ("href", "src"):
-                value = node.attrs.get(attribute)
-                if value is None:
-                    continue
+            references = [node.attrs[attr] for attr in ("href", "src") if attr in node.attrs]
+            # Portfolio srcsets use local paths without commas or whitespace.
+            references.extend(candidate.strip().split()[0] for candidate in
+                              node.attrs.get("srcset", "").split(",") if candidate.strip())
+            for value in references:
                 check(not LEGACY_FILE.match(Path(unquote(urlsplit(value).path)).name),
                       f"{location}: link to removed Notes content: {value}")
                 target = local_target(path, value)
